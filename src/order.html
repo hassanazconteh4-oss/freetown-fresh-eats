@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Freetown Fresh Eats - local Sierra Leonean food, fresh every day.">
+<title>Order - Freetown Fresh Eats</title>
+<link rel="icon" href="images/mark.svg" type="image/svg+xml">
+<link rel="stylesheet" href="styles/main.css">
+</head>
+<body>
+<header class="bar"><div class="wrap row">
+<a class="brand" href="index.html"><img src="images/mark.svg" alt="" width="32" height="32"> Freetown Fresh Eats</a>
+<ul class="menu"><li><a href="index.html">Home</a></li><li><a href="menu.html">Menu</a></li><li><a href="order.html" class=here>Order</a></li><li><a href="reservations.html">Reservations</a></li><li><a href="contact.html">Contact</a></li></ul></div></header>
+<main class="wrap">
+<h1>Build your order</h1><p class="sub">Choose quantities; the total updates instantly.</p>
+<form id="order"><table class="t"><thead><tr><th>Dish</th><th>Price</th><th>Qty</th></tr></thead><tbody>
+<tr><td>Jollof Rice &amp; Chicken</td><td>NLe 45</td><td><input type="number" min="0" max="20" value="0" data-price="45" aria-label="Quantity"></td></tr><tr><td>Cassava Leaf &amp; Rice</td><td>NLe 40</td><td><input type="number" min="0" max="20" value="0" data-price="40" aria-label="Quantity"></td></tr><tr><td>Groundnut Soup</td><td>NLe 42</td><td><input type="number" min="0" max="20" value="0" data-price="42" aria-label="Quantity"></td></tr><tr><td>Fried Plantain</td><td>NLe 15</td><td><input type="number" min="0" max="20" value="0" data-price="15" aria-label="Quantity"></td></tr><tr><td>Akara Bites</td><td>NLe 12</td><td><input type="number" min="0" max="20" value="0" data-price="12" aria-label="Quantity"></td></tr><tr><td>Fresh Ginger Juice</td><td>NLe 10</td><td><input type="number" min="0" max="20" value="0" data-price="10" aria-label="Quantity"></td></tr><tr><td>Sorrel (Bissap)</td><td>NLe 10</td><td><input type="number" min="0" max="20" value="0" data-price="10" aria-label="Quantity"></td></tr><tr><td>Coconut Cake</td><td>NLe 18</td><td><input type="number" min="0" max="20" value="0" data-price="18" aria-label="Quantity"></td></tr>
+</tbody></table><p class="total">Total: <b id="sum">NLe 0</b></p></form>
+</main>
+<footer class="foot"><div class="wrap"><p>&copy; 2026 Freetown Fresh Eats &middot; Freetown, Sierra Leone</p>
+<p class="small">Sample restaurant site for a university deployment assignment &middot; <a href="/ping">ping</a></p></div></footer>
+<script src="scripts/site.js"></script>
+</body></html>

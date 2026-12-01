@@ -1,0 +1,8 @@
+services:
+  fresh-web:
+    build: .
+    image: fresh-eats:1.0
+    container_name: fresh-web
+    ports:
+      - "127.0.0.1:8082:80"
+    restart: unless-stopped
